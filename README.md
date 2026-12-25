@@ -40,7 +40,8 @@ It generates a processed report with findings classified as `OPEN` or
 -   **Software and installation path validation:** Extracts and
     normalizes installation paths to help distinguish software
     installations.
--   **SSL false-positive validation:** Applies dedicated SSL-related
+-   **SSL false-positive validation:** (As per Clients Requirement)Applies dedicated 
+    for SSL Self Signed Certificate and SSL Cannot be Trusted Findings as False Positive
     validation rules.
 -   **Interactive dashboard:** Streamlit interface with Plotly
     visualizations and processed report generation.
@@ -117,9 +118,7 @@ Nessus-FP-Analyzer/
 
   `modules.txt`                        Lists the Python dependencies
                                        required by the application.
-
-  `run_app.spec`                       PyInstaller specification file used
-                                       for executable packaging.
+                                       
   ------------------------------------------------------------------------
 
 ## Technology Stack and Dependencies
