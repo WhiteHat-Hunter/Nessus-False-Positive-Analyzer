@@ -227,10 +227,11 @@ your web browser.
   `OPEN`                              The finding remains classified as
                                       open (unique) by the analyzer and requires
                                       review.
-
+                                      
   `FALSE POSITIVE`                    The finding meets the configured
                                       false-positive (duplicate) validation
                                       conditions.
+                                      
   ---------------------------------------------------------------------------------
 
 Automated classifications should be reviewed by a security analyst
