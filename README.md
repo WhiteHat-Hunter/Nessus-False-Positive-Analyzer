@@ -76,9 +76,6 @@ Nessus-FP-Analyzer/
 
 ### Main Components
 
-  ------------------------------------------------------------------------
-  Component                            Responsibility
-  ------------------------------------ -----------------------------------
   `run_app.py`                         Main application launcher.
 
   `streamlit_app.py`                   Main GUI and frontend; connects the
@@ -125,8 +122,6 @@ Nessus-FP-Analyzer/
 
 The application uses Python and the following packages:
 
-  Package       Purpose
-  ------------- -----------------------------------------------------------
   `pandas`      DataFrame operations and vulnerability report processing.
   `openpyxl`    Reading and writing Excel workbooks.
   `pyarrow`     Columnar data processing support.
@@ -221,17 +216,14 @@ your web browser.
 
 ### Output Classification
 
-  --------------------------------------------------------------------------------
-  Comment                             Meaning
-  ----------------------------------- --------------------------------------------
   `OPEN`                              The finding remains classified as
                                       open (unique) by the analyzer and requires
                                       review.
-                                      
+  --------------------------------------------------------------------------------
+
   `FALSE POSITIVE`                    The finding meets the configured
                                       false-positive (duplicate) validation
                                       conditions.
-                                      
   ---------------------------------------------------------------------------------
 
 Automated classifications should be reviewed by a security analyst
