@@ -1,0 +1,96 @@
+products:
+
+  browsers:
+    - google chrome
+    - microsoft edge
+    - mozilla firefox
+
+  web_servers:
+    - apache
+    - apache tomcat
+    - nginx
+    - ngnix
+
+  crypto:
+    - openssl
+    - tls
+    - curl
+
+  java:
+    - java
+    - oracle java
+    - oracle java se
+    - openjdk
+    - azul
+
+  adobe:
+    - adobe
+    - acrobat
+    - adobe reader
+    - acrobat reader
+
+  compression:
+    - 7-zip
+
+  remote_access:
+    - anydesk
+    - putty
+    - winscp
+
+  monitoring:
+    - splunk
+    - zabbix
+
+  database:
+    - sql server
+    - sql server odbc driver
+    - sql server ole db driver
+    - mysql
+    - postgresql
+    - mongodb
+    - oracle
+
+  office:
+    - microsoft office
+    - microsoft excel
+    - microsoft word
+
+  virtualization:
+    - vmware
+
+  operating_systems:
+    - windows
+    - ubuntu
+    - debian
+    - centos
+    - rhel
+    - red hat
+    - almalinux
+    - amazon linux
+    - suse
+    - canonical
+
+  development:
+    - node.js
+    - jquery
+    - spring
+    - ruby
+
+  editors:
+    - notepad
+    - notepad++
+    - vim
+
+  multimedia:
+    - ffmpeg
+    - imagemagick
+
+  hardware:
+    - dell
+    - ibm
+    - nvidia
+
+  services:
+    - nfs
+    - gnome
+    - icmp

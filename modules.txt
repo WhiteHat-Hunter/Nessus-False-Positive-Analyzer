@@ -1,0 +1,8 @@
+pandas
+openpyxl
+pyarrow
+packaging
+loguru
+plotly
+pyyaml
+streamlit
